@@ -4,10 +4,12 @@
     "title": "Red Extended Space",
     "author": "RedMike-PT",
     "contact": "",
-    "homepage": "",
+    "homepage": "https://github.com/NunoMarquesRM/RESpace",
     "factorio_version": "2.1",
-    "dependencies": ["base >= 2.1",
-        "RExtended >= 2.5"
+    "dependencies": [
+        "base >= 2.1",
+        "space-age >= 2.1",
+        "RExtended >= 2.5.10"
     ],
     "description": "Extends the game with a few planets."
 }

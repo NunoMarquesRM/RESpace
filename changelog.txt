@@ -3,3 +3,16 @@ Version: 0.0.1
 Date: 15-12-2026
   Major Features:
     - Mod Created
+    - Registered Caerulea and defined its surface properties, including Mineral Resonance.
+    - Added English, European Portuguese and Brazilian Portuguese translations for Caerulea.
+    - Added five buildable land tiles and seeded terrain generation for Caerulea.
+    - Added shallow and deep mineral lakes that supply Pressurized Water through offshore pumps.
+    - Landfill covers shallow mineral lakes. Foundation covers both depths.
+    - Added Mineral Plains, Mineral Lake Districts, Crystalline Highlands, Crystalline Valleys
+      and Mineral Archipelagos with gradual terrain transitions.
+    - Added three starting layouts with a mineral lake, expansion routes and future mine sites.
+    - Added Mineral Cliffs with gaps for passage and support for Cliff Explosives.
+    - Registered finite Blue Quartz and Azurium deposits using the vanilla basic-solid category.
+  Changes:
+    - Requires Space Age 2.1 and RExtended 2.5.10 or later.
+    - Lightened Fractured Slate and adjusted land tints to distinguish shores and crystal terrain.
