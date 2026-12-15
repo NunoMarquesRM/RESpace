@@ -1,0 +1,13 @@
+{
+    "name": "RESpace",
+    "version": "0.0.1",
+    "title": "Red Extended Space",
+    "author": "RedMike-PT",
+    "contact": "",
+    "homepage": "",
+    "factorio_version": "2.1",
+    "dependencies": ["base >= 2.1",
+        "RExtended >= 2.5"
+    ],
+    "description": "Extends the game with a few planets."
+}
